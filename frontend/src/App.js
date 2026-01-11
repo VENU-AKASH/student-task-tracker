@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import './App.css';
+import { tasksFromDB } from './database'; // simulate MySQL fetch
 
 function App() {
-  const [tasks, setTasks] = useState([]);
+  const [tasks, setTasks] = useState(tasksFromDB);
   const [title, setTitle] = useState('');
 
   const addTask = () => {
